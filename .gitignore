@@ -1,0 +1,27 @@
+# Dependencies & build outputs
+node_modules/
+backend/dist/
+backend/data/
+backend/.env
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+
+# Flutter & mobile build caches
+app/.dart_tool/
+app/.flutter-plugins
+app/.flutter-plugins-dependencies
+app/.packages
+app/build/
+app/android/.gradle/
+app/android/local.properties
+app/ios/Pods/
+app/ios/.symlinks/
+app/ios/Flutter/Flutter.framework
+app/ios/Flutter/Flutter.podspec
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
+*.log
